@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Dmas-krniawan/Dmas-krniawan/output/dimas_termux_typing (1).gif" width="100%">
-</p>
+![GitHub stats](https://stats-svg.vercel.app/api/github-status?username=Dmas-krniawan)
  
 ## 👋 About Me
 
