@@ -73,19 +73,9 @@ A digital public-service portal concept designed to simplify access to local ser
 
 ## 📊 GitHub
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Dmas-krniawan&show_icons=true&hide_border=true&bg_color=ffffff&title_color=0f172a&icon_color=06b6d4&text_color=475569&rank_icon=github"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dmas-krniawan&layout=compact&hide_border=true&bg_color=ffffff&title_color=0f172a&text_color=475569"/>
-
-<br><br>
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=Dmas-krniawan&theme=default&hide_border=true&background=ffffff&ring=06b6d4&fire=06b6d4&currStreakLabel=0f172a"/>
-
-</div>
-
----
+<p align="center">
+  <img width="70%" src="https://raw.githubusercontent.com/Dmas-krniawan/Dmas-krniawan/output/streak-fire.svg"/>
+</p>
 
 ## 🐍 Contribution Activity
 
