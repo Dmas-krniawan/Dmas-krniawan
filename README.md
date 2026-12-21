@@ -15,34 +15,6 @@ const dimas = {
 };
 ```
 
----
-
-## 🚀 What I'm Building
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=600&lines=%3E+LOADING+PROJECTS...;%3E+ACCESS+GRANTED" alt="projects"/>
-
-<img width="100%" src="https://raw.githubusercontent.com/Dmas-krniawan/Dmas-krniawan/output/projects-cyber.svg"/>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,18&height=3"/>
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=3000&pause=800&color=FF2BD6&center=true&vCenter=true&width=600&lines=%3E+TECH_STACK.exe;%3E+SYSTEM+ONLINE"/>
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,nodejs,express,mongodb,postgres,tailwind,figma,git,github,vscode&perline=8&theme=dark"/>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,18&height=80&section=footer"/>
-
-</div>
-
 ## 📊 GitHub
 
 <p align="center">
