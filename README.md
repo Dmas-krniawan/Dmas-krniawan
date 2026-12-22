@@ -18,7 +18,7 @@ const dimas = {
 ## 📊 GitHub
 
 <p align="center">
-  <img width="70%" src="https://raw.githubusercontent.com/Dmas-krniawan/Dmas-krniawan/output/streak-fire.svg"/>
+  <img width="70%" src="https://raw.githubusercontent.com/Dmas-krniawan/Dmas-krniawan/main/streak-fire.svg"/>
 </p>
 
 ## 🐍 Contribution Activity
